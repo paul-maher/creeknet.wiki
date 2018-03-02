@@ -4,6 +4,8 @@ This is the home page from the creekNet environmental data collection project. T
 
 The vision is to enable citizen science, to quickly, simply and reliably put the data in the hands of the people that need it. The botanists, the students.
 
+There are basically three targets, data collection, data storing and data surfacing. the goal always is to make this as simple as possible for the end users. 
+
 
 ### Hardware
 
