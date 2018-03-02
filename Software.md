@@ -1,1 +1,17 @@
 The software for the creekNet project is written in Python and uses existing Python libraries where possible. The philosophy is to build a suite a python classes that can be combined simply together to produce generic data collection units. 
+
+The Python classes are as follows:
+
+### w1temperaturesensorarray.py
+This class manages an array of DS18B20 1-wire temperature sensors. It uses an existing 1-wire library called 'W1ThermSensor' and extend the library to support more flexible configuration and logging
+
+### CreekTracer
+Add entries to a trace file to monitor and diagnose creekNet activity. Entries are logged as DEBUG, INFO, WARNING or ERROR according the severity and the logging level is controlled via the creekNet configuration file.
+
+### ValueLogger
+Append a series of values ot a creekNet data log file. These are typically held in CSV format and roll over at the end of each day.
+
+### creekNetCfg
+Manages the creekNet configuration file. the file is held in a JSON format and this class abstracts the detail of the operation of the creekNet program and the definition of the sensors. 
+
+
