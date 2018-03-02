@@ -1,5 +1,8 @@
-`main() {
+`main() 
+``{
+
     printf("hello")
+
 }`
 
 `{`
