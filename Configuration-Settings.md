@@ -1,8 +1,6 @@
 `main() 
 `{
-
     printf("hello")
-
 }`
 
 `{`
