@@ -1,0 +1,1 @@
+The software for the creekNet project is written in Python and uses existing Python libraries where possible. The philosophy is to build a suite a python classes that can be combined simply together to produce generic data collection units. 
