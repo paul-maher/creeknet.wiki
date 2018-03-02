@@ -2,7 +2,7 @@ The software for the creekNet project is written in Python and uses existing Pyt
 
 The Python classes are as follows:
 
-### w1temperaturesensorarray.py
+### W1TemperatureSensorArray
 This class manages an array of DS18B20 1-wire temperature sensors. It uses an existing 1-wire library called 'W1ThermSensor' and extend the library to support more flexible configuration and logging
 
 ### CreekTracer
@@ -13,5 +13,8 @@ Append a series of values ot a creekNet data log file. These are typically held 
 
 ### creekNetCfg
 Manages the creekNet configuration file. the file is held in a JSON format and this class abstracts the detail of the operation of the creekNet program and the definition of the sensors. 
+
+###LedArray
+Manages an array of status indicators on the Raspberry Pi breakout board. These are green for activity, orange for a warning status and red for an error status. These are signed as quick indicators and will reflact issues being written to the creekNet tracing file.
 
 
