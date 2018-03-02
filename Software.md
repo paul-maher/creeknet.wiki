@@ -11,7 +11,7 @@ Add entries to a trace file to monitor and diagnose creekNet activity. Entries a
 ### ValueLogger
 Append a series of values ot a creekNet data log file. These are typically held in CSV format and roll over at the end of each day.
 
-### creekNetCfg
+### CreekNetCfg
 Manages the creekNet configuration file. the file is held in a JSON format and this class abstracts the detail of the operation of the creekNet program and the definition of the sensors. 
 
 ###LedArray
