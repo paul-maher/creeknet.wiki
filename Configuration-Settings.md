@@ -1,14 +1,14 @@
-`{
-     "sensors": [
-        {
-            "id":"031722a500ff",
-            "description":"2M-Depth",
-            "xfactor":"1",
-            "yoffset":"0",
-            "exportToMazi":"False",
-            "colour":"Red",
-            "enabled":"True"
-        },
+``{`
+     `"sensors": [`
+        `{`
+            `"id":"031722a500ff",`
+            `"description":"2M-Depth",`
+            `"xfactor":"1",`
+            `"yoffset":"0",`
+            `"exportToMazi":"False",`
+            `"colour":"Red",`
+            `"enabled":"True"`
+        `},`
         {
             "id":"0417a21030ff",
             "description":"5M-Depth",
