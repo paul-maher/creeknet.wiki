@@ -6,11 +6,4 @@ The vision is to enable citizen science, to quickly, simply and reliably put the
 
 There are basically three targets, data collection, data storing and data surfacing. the goal always is to make this as simple as possible for the end users. 
 
-Installtion
-
-Troubleshooting 
-
-Enhancements
-
-Interaction with the MAZI Portal
 
