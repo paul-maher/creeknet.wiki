@@ -1,9 +1,9 @@
 The software use a Python class CreekTracer to append entries to a trace file, by default this is trace/creeknettrace.log. The tracing level is defined in the configuration file, for example:
 
 `    "parameters": {
-        "delay":"60",
-        "gcuid":"GCU001",
-        "title":"Creeknet - River",
+`        "delay":"60",
+`        "gcuid":"GCU001",
+`        "title":"Creeknet - River",
         "lat":"-0.456",
         "long":"41.45346",
         "maziServerAddress":"192.168.1.118",
