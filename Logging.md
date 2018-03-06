@@ -1,3 +1,5 @@
+The software use a Python class CreekTracer to append entries to a trace file, by default this is trace/creeknettrace.log. The tracing level is defined in the configuration file, for example:
 
-###CreekTracer
-Add entries to a trace file to monitor and diagnose creekNet activity. Entries are logged as DEBUG, INFO, WARNING or ERROR according the severity and the logging level is controlled via the creekNet configuration file.
+The trace level can be one of Error, Warning, Info, Debug with increasing levels of verbosity. The tracing level is read form the config file on each iteration of checking the sensors, so if the interval is set to 300, it will take up to 300 seconds before the new logging level will take effect.
+
+
