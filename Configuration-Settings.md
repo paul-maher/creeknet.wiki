@@ -59,11 +59,17 @@ description": Text field containg the description of the sensor. This will appea
 Within the parameters section the values are:
 
 "delay": Number of seconds between sensor readings
+
 "gcuid": Name of this sensor, appears as part of the name of the CSV file
+
 "title": Text description of this sensor. Not currently used
+
 "lat": Text value of latitude of this sensor. Not currently used
+
 "long": Text value of longditude of this sensor. Not currently used
+
 "maziServerAddress": IP address of the MAZI portal server 
+
 "traceLevel": Level of entries to be written to the trace file
 
 
