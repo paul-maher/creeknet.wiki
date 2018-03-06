@@ -14,7 +14,7 @@ Append a series of values ot a creekNet data log file. These are typically held 
 ### CreekNetCfg
 Manages the creekNet configuration file. the file is held in a JSON format and this class abstracts the detail of the operation of the creekNet program and the definition of the sensors. 
 
-###LedArray
+### LedArray
 Manages an array of status indicators on the Raspberry Pi breakout board. These are green for activity, orange for a warning status and red for an error status. These are signed as quick indicators and will reflact issues being written to the creekNet tracing file.
 
 ###LedArray
