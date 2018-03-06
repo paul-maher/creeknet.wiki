@@ -6,10 +6,12 @@ The creekNet software can 'push' readings to a MAZI Portal Server, but the proce
 
 The Python files are expected to print out the readings to stdout. The mazi-sense.sh script collects these values and writes them to the database. 
 
-In the context of the creekNet data collectors the mazi-sense.sh files is install locally. It is invoked using the following options:
+In the context of the creekNet data collectors the mazi-sense.sh files is install locally. It is invoked from within the creekNet program using the following options:
 
     sudo bash /root/back-end/mazi-sense.sh -n creekrdr -t --store -D " + <mazi-server-ip>
 
 This will cause the script to invoke the file called /root/back-end/lib/creekrdr.py and take the value that it writes to stdout and write it into the remote MySQL database on the MAZI server.
+
+Remember that the -n option, is the name of a sensor so a .py file with the same name must exist in /root/back-end/lib. The decision whether or not to write a value to the MAZI server, and which parameter is passed onto the -n option is controlled in the configuration JSON file. 
 
 
