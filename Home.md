@@ -6,4 +6,8 @@ The vision is to enable citizen science, to quickly, simply and reliably put the
 
 There are basically three targets, data collection, data storing and data surfacing. the goal always is to make this as simple as possible for the end users. 
 
+The collection process typically uses a selection of low cost simple sensors such as a 1-wire temperature sensor. The creekNet software will periodically collect values from the sensors and record the values as entries into a local CSV file. IF a local MAZI portal server is available the software can be configured to commit sensor readings to its database. A separate task can also copy the data files to a protected Google drive area where they can be shared for consumption by various interested stakeholders. 
+
+
+
 
