@@ -40,3 +40,30 @@ The configuration options for the creekNet pjoject are held in a configuration f
         "traceLevel":"Warning"
     }
 
+Within the sensors, the entries are defined as:
+
+"id": Text field containing the 1-Wire device ID of this sensor
+
+description": Text field containg the description of the sensor. This will appear as the column header in the CSV files
+
+"xfactor": String factor for adjusting/normalising sensor readings. Not currently used
+
+"yoffset": String factor for adjusting/normalising  sensor readings. Not currently used
+
+"exportToMazi": False if you don't want this sensor reading written to MAZI. Otherwise the name of the Sensor to invoke. 
+
+"colour": String value, ideally the colour of the cable tie on the sensor to aid identification
+
+"enabled": String value "True" or "False"  to enable or disable the sensor
+
+Within the parameters section the values are:
+
+"delay": Number of seconds between sensor readings
+"gcuid": Name of this sensor, appears as part of the name of the CSV file
+"title": Text description of this sensor. Not currently used
+"lat": Text value of latitude of this sensor. Not currently used
+"long": Text value of longditude of this sensor. Not currently used
+"maziServerAddress": IP address of the MAZI portal server 
+"traceLevel": Level of entries to be written to the trace file
+
+
