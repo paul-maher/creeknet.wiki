@@ -1,16 +1,1 @@
-The software use a Python class CreekTracer to append entries to a trace file, by default this is trace/creeknettrace.log. The tracing level is defined in the configuration file, for example:
-
-    "parameters": {
-        "delay":"60",
-        "gcuid":"GCU001",
-        "title":"Creeknet - River",
-        "lat":"-0.456",
-        "long":"41.45346",
-        "maziServerAddress":"192.168.1.118",
-        "traceLevel":"Warning"
-    }
-
-
-The trace level can be one of Error, Warning, Info, Debug with increasing levels of verbosity. The tracing level is read from the config file on each iteration of checking the sensors, so for example if the 'delay'is set to 300, it will take up to 300 seconds before the new logging level will take effect.
-
-
+Temperature values read from the sensors are written to a series of logging files in a CSV format. The configuration file defines the sensors to be read (enabled: true/false) and the header to be written to the CSV files. Be default the software creates a new file on the first time of writing each day, so each file will hold one days of data. The xxx configuration setting defines how often the sensors are read and therefore how many readings are in each daily file. 
