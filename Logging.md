@@ -9,7 +9,7 @@ A typical log file will look like:
     13/03/2018,18:27:26,17.31,28.44,17.44,17.25
     13/03/2018,18:28:32,17.31,28.19,17.50,17.25
 
-The log file name is based on the configuration setting xxx and the date/time. For example:
+The log file name is based on the configuration setting 'gcuid' and the date/time. For example:
 
     GCU001-2018-02-24.csv  
     GCU001-2018-02-27.csv  
