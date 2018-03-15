@@ -14,6 +14,6 @@ This will cause the script to invoke the file called /root/back-end/lib/creekrdr
 
 Remember that the -n option, is the name of a sensor so a .py file with the same name must exist in /root/back-end/lib. The sensor must take exactly one reading and print the value to stdout. For the creekNet software each of these files is identical and reads its values from the configuration JSON file so they are actually symbolic links to one file.
 
-The decision whether or not to write a value to the MAZI server, and which parameter will be passed onto the -n option of mazi-sense.sh is controlled in the configuration JSON file. Note that the software will attempt to ping the MAZI serve on on the address specified in the xxx parameter in the configurarion file. If no ping response is received it will abandon the attempt and the 'mazi-sense.sh' script will not be run. 
+The decision whether or not to write a value to the MAZI server, and which parameter will be passed onto the -n option of mazi-sense.sh is controlled in the configuration JSON file. Note that the software will attempt to ping the MAZI server on on the address specified in the 'maziServerAddress' parameter in the configuration file. If no ping response is received it will abandon the attempt and the 'mazi-sense.sh' script will not be run. 
 
 
