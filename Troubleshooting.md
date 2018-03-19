@@ -1,1 +1,1 @@
-TODO
+If the creeknet data collector is not working, the first thing to do is increase the tracing level to 'debug' So edit file file creeknetcfg.json and set xxx
