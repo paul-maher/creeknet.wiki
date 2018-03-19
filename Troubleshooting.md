@@ -27,6 +27,6 @@ Then reboot. To run the software manually use:
     cd /home/pi/development/1wtemp
     python3 creeknet.py
 
-
+Once the diagnostic phase is over, remove the '#' character and reboot again. Once the reboot is completed you should see the green LED start to flash at 1Hz. This confirms the software is running.
 
 
