@@ -1,11 +1,41 @@
-1. Install and update Raspbetty Pi on SD card.
-1. Enable 1-Wire, reboot
-1. Install Libraries from Pimironi, shutdown
-1. Attach sensors
-1. Reboot
-1. Copy creeknet Python files, create log and trace directories
-1. Use 1wthermsensor to list out the hardware ID's
-1. Edit creeknetcfg.json and paste in the hardware IDs
+### Install 1-Wire
+
+1. Install and update Raspberry Pi on SD card.
+If you are unsure how to do this there are many excellent resources on the internet to guide you through.
+
+1. Use the Pi configuration tool to set the Pi to boot onto the command line (CLI) and expand the filesystem to use the whole memory card.
+
+1. Enable 1-Wire. You need to edit /boot/config.txt You can edit that file with nano by running sudo nano /boot/config.txt and then scrolling to the bottom and add
+
+    dtoverlay=w1-gpio
+
+Then reboot the Pi
+
+1. We will be using the most excellent 1-Wire libraries from Adafruit: [Adafruit Python Libraries](W1ThermSensor). Follow those instructions to install the libraries, i.e:
+
+    sudo apt-get install python3-w1thermsensor
+
+1. Shutdown the Pi, not strictly necessary but reduces risk.
+
+1. Now attach your 1-Wire 18B20 sensors to the screw terminals in the connector box. If necessary drill any extra holes required.
+
+1. Restart the Pi.
+
+1. Use the w1thermsensor command to list out the hardware ID's, i.e:
+
+    w1thermsensor ls
+
+### Install MAZI Back end components
+
+### Install and configure Creeknet
+
+1. Copy creeknet Python files, 
+
+1. Create the log and trace directories
+
+1. Edit creeknetcfg.json and paste in the hardware IDs you got from the w1thermsensor command. Change the name prefix and descriptions to reflect your environment.
+
+
 
 
 
