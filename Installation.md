@@ -7,13 +7,13 @@ If you are unsure how to do this there are many excellent resources on the inter
 
 1. Enable 1-Wire. You need to edit /boot/config.txt You can edit that file with nano by running sudo nano /boot/config.txt and then scrolling to the bottom and add
 
-    dtoverlay=w1-gpio
+        dtoverlay=w1-gpio
 
     Then reboot the Pi
 
 1. We will be using the most excellent 1-Wire libraries from Adafruit: [Adafruit Python Libraries](W1ThermSensor). Follow those instructions to install the libraries, i.e:
 
-    sudo apt-get install python3-w1thermsensor
+        sudo apt-get install python3-w1thermsensor
 
 1. Shutdown the Pi, not strictly necessary but reduces risk.
 
@@ -23,7 +23,7 @@ If you are unsure how to do this there are many excellent resources on the inter
 
 1. Use the w1thermsensor command to list out the hardware ID's, i.e:
 
-    w1thermsensor ls
+        w1thermsensor ls
 
     Make a not of the hardware id's as you will need these for a later step
 
@@ -39,14 +39,14 @@ TODO
 
 1. Edit creeknetcfg.json and paste in the hardware IDs you got from the w1thermsensor command. Change the name prefix and descriptions to reflect your environment.
 
-1. Set the creeknet software to run automatcially on reboot. Use the command 
+1. Set the creeknet software to run automatcially on reboot. Edit the crontab file using the command 
 
-    sudo crontab -e
+        sudo crontab -e
 
-And add these lines to the bottom of the file:
+    And add these lines to the bottom of the file:
 
-    # Start Creeknet Data Collector
-    @reboot sudo python3 /home/pi/development/1wtemp/creeknet.py
+        # Start Creeknet Data Collector
+        @reboot sudo python3 /home/pi/development/1wtemp/creeknet.py
 
 
 
