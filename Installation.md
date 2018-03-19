@@ -3,13 +3,13 @@
 1. Install and update Raspberry Pi on SD card.
 If you are unsure how to do this there are many excellent resources on the internet to guide you through.
 
-1. Use the Pi configuration tool to set the Pi to boot onto the command line (CLI) and expand the filesystem to use the whole memory card.
+1. Connect up a keyboard and monitor (and mouse if your build automatically takes you into the graphical interface) then use the Pi configuration tool to set the Pi to boot onto the command line (CLI) and expand the filesystem to use the whole of the SD card.
 
 1. Enable 1-Wire. You need to edit /boot/config.txt You can edit that file with nano by running sudo nano /boot/config.txt and then scrolling to the bottom and add
 
     dtoverlay=w1-gpio
 
-Then reboot the Pi
+    Then reboot the Pi
 
 1. We will be using the most excellent 1-Wire libraries from Adafruit: [Adafruit Python Libraries](W1ThermSensor). Follow those instructions to install the libraries, i.e:
 
@@ -24,6 +24,8 @@ Then reboot the Pi
 1. Use the w1thermsensor command to list out the hardware ID's, i.e:
 
     w1thermsensor ls
+
+    Make a not of the hardware id's as you will need these for a later step
 
 ### Install MAZI Back end components
 
