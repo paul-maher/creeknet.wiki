@@ -3,7 +3,7 @@ If the creeknet data collector is not working, the first thing to do is increase
 
     "traceLevel":"Debug"
 
-On the next iteration of the software checking the sensor readings it will start to write additional information into the file 'trace/creektracelog.txt'. Review these entries and this will be the best clue as to what is going wrong. 
+On the next iteration of the software checking the sensor readings it will start to write additional information into the file 'trace/creeknettrace.log'. Review these entries and this will be the best clue as to what is going wrong. 
 
 ### LEDs
 In addition, in the breakout board there are three LEDs. The green LED will flash every second while the software is in a waiting state. It will stay on constantly while the sensors are being read. If there is an error reading one or more of the sensors then the orange LED will be illuminated and will stay on. If there is an error will all of the sensors (i.e. they all return zero values) the red LED will come on and stay on. These events should be recorded in the trace file.
@@ -19,6 +19,8 @@ This is the colour of the zip ties on the end of the sensor which should help yo
 
 ### Setting the software to run manually
 Run the command 'sudo crontab -e' and add a '#' character to comment out the line as follows:
+
+    #@reboot sudo python3 /home/pi/development/1wtemp/creeknet.py
 
 Then reboot. To run the software manually use:
 
