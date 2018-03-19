@@ -3,7 +3,7 @@ The software for the creekNet project is written in Python and uses existing Pyt
 The Python classes are as follows:
 
 ### W1TemperatureSensorArray
-This class manages an array of DS18B20 1-wire temperature sensors. It uses an existing 1-wire library called 'W1ThermSensor' and extend the library to support more flexible configuration and logging. This class will illuminate the activity (green) LED while working. If on of the sensors reading returns an error it will illuminate the warning (orange) LED. If all the sensors return error values it will illuminate the error (red) LED.
+This class manages an array of DS18B20 1-wire temperature sensors. It uses an existing 1-wire Adafruit library called 'W1ThermSensor' and extends the library to support more flexible configuration and logging. This class will illuminate the activity (green) LED while working. If on of the sensors reading returns an error it will illuminate the warning (orange) LED. If all the sensors return error values it will illuminate the error (red) LED.
 
 ### CreekTracer
 Add entries to a trace file to monitor and diagnose creekNet activity. Entries are logged as DEBUG, INFO, WARNING or ERROR according the severity and the logging level is controlled via the creekNet configuration file.
