@@ -27,6 +27,8 @@ Then reboot the Pi
 
 ### Install MAZI Back end components
 
+TODO
+
 ### Install and configure Creeknet
 
 1. Copy creeknet Python files, 
