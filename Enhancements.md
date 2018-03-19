@@ -5,7 +5,7 @@ Not all DS18B20s are created equally.  Some read a litlle bit higher or lower th
 The temperature sensors will fail eventually given the hostile environment they are exposed to. A nice enhancement might be to have the creekNet software report back sensor failure proactively, perhaps through email.
 
 ### Additional sensors
-Currently only 1-Wire sensors are supported. The brekout board has lots ov avilable space to allow addition of other types of sensors, e.g. I2C or analog.
+Currently only 1-Wire sensors are supported. The breakout board has lots of available space to allow addition of other types of sensors, e.g. I2C or analog.
 
 ### Self configuring
 Its fiddly and error prone to set up the creeknetcfg.json file for the first time. A possible enhancment woulf be to have a utility to query the 1-Wire bus, prompt for other settings and produce the configuration file automatically.
