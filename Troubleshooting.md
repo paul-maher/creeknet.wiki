@@ -1,13 +1,30 @@
+### Tracefile
 If the creeknet data collector is not working, the first thing to do is increase the tracing level to the maximum level, so edit the file creeknetcfg.json and set 
 
     "traceLevel":"Debug"
 
 On the next iteration of the software checking the sensor readings it will start to write additional information into the file 'trace/creektracelog.txt'. Review these entries and this will be the best clue as to what is going wrong. 
 
+### LEDs
 In addition, in the breakout board there are three LEDs. The green LED will flash every second while the software is in a waiting state. It will stay on constantly while the sensors are being read. If there is an error reading one or more of the sensors then the orange LED will be illuminated and will stay on. If there is an error will all of the sensors (i.e. they all return zero values) the red LED will come on and stay on. These events should be recorded in the trace file.
 
+### Replacing a sensor
 In the event of errors from the sensors, check the electrical connections to the external connector box. The sensors are all wired in parallel so if necessary power off the Pi and use a multi-meter to check the continuity. 
 
 If one of the sensors appears to be consistently returning a zero or error value it may need to be replaced (they are not really designed for salt-water so they will fail eventually). Look in the creeknetcfg.json file and identify (from the column name) the sensor that is failing. You will see an entry like:
 
-    xxxx
+    "colour":"Red",
+
+This is the colour of the zip ties on the end of the sensor which should help you identify which sensor to replace. When the new sensor is installed, use the 1wxxx command to identify the hardware id of the new sensor and paste that into the creeknetcfg.json file. Check the log files to confirm this has resolved the issue.
+
+### Setting the software to run manually
+Run the command 'sudo crontab -e' and add a '#' character to comment out the line as follows:
+
+Then reboot. To run the software manually use:
+
+    cd /home/pi/development/1wtemp
+    python3 creeknet.py
+
+
+
+
