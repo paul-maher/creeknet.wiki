@@ -35,7 +35,14 @@ Then reboot the Pi
 
 1. Edit creeknetcfg.json and paste in the hardware IDs you got from the w1thermsensor command. Change the name prefix and descriptions to reflect your environment.
 
+1. Set the creeknet software to run automatcially on reboot. Use the command 
 
+    sudo crontab -e
+
+And add these lines to the bottom of the file:
+
+    # Start Creeknet Data Collector
+    @reboot sudo python3 /home/pi/development/1wtemp/creeknet.py
 
 
 
