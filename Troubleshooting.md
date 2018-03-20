@@ -30,7 +30,7 @@ Then reboot. To run the software manually use:
 Once the diagnostic phase is over, remove the '#' character and reboot again. Once the reboot is completed you should see the green LED start to flash at 1Hz. This confirms the software is running.
 
 ### Missing w1thermsensor command
-If this command is not present after you have intalled the Adafruit libraries it may mean your Pi is not up to date. TO update it use the commands:
+If this command is not present after you have intalled the Adafruit libraries it may mean your Pi is not up to date. To update it use the commands:
 
     sudo apt-get update
     sudo apt-get upgrade
