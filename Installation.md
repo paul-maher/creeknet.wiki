@@ -33,9 +33,13 @@ TODO
 
 ### Install and configure Creeknet
 
-1. Copy creeknet Python files, 
+1. Create the directories 
+    /home/pi/creeknet
+    /home/pi/creeknet/utils
+    /home/pi/creeknet/logs
+    /home/pi/creeknet/trace
 
-1. Create the log and trace directories
+1. Copy creeknet Python files, 
 
 1. Edit creeknetcfg.json and paste in the hardware IDs you got from the w1thermsensor command. Change the name prefix and descriptions to reflect your environment.
 
