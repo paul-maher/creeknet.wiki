@@ -25,7 +25,7 @@ If you are unsure how to do this there are many excellent resources on the inter
 
         w1thermsensor ls
 
-    Make a not of the hardware id's as you will need these for a later step
+    Make a note of the hardware id's as you will need these for a later step
 
 ### Install MAZI Back end components
 
