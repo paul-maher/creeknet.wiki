@@ -1,7 +1,7 @@
 ### Install 1-Wire
 
 1. Install and update Raspberry Pi on SD card.
-If you are unsure how to do this there are many excellent resources on the internet to guide you through.
+If you are unsure how to do this there are many excellent resources on the internet to guide you through. Make sure the timezone is set up to suit your requirements. If you set it to use the local time than the times in the log files will automatically follow DST settings. Otherwise leave it at default to use GMT/UTC.
 
 1. Connect up a keyboard and monitor (and mouse if your build automatically takes you into the graphical interface) then use the Pi configuration tool to set the Pi to boot onto the command line (CLI) and expand the filesystem to use the whole of the SD card.
 
