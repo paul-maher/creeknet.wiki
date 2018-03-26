@@ -1,8 +1,10 @@
 ### Install 1-Wire
 
 1. Install and update Raspberry Pi on SD card.
-If you are unsure how to do this there are many excellent resources on the internet to guide you through. Make sure the timezone is set up to suit your requirements. If you set it to use the local time than the times in the log files will automatically follow DST settings. Otherwise leave it at default to use GMT/UTC.
+If you are unsure how to do this there are many excellent resources on the internet to guide you through. Make sure the timezone is set up to suit your requirements. If you set it to use the local time than the times in the log files will automatically follow DST settings. Otherwise leave it at default to use GMT/UTC. The local timezone setting is configured by using the commmand:
 
+        sudo raspi-config
+    
 1. Connect up a keyboard and monitor (and mouse if your build automatically takes you into the graphical interface) then use the Pi configuration tool to set the Pi to boot onto the command line (CLI) and expand the filesystem to use the whole of the SD card.
 
 1. Enable 1-Wire. You need to edit /boot/config.txt You can edit that file with nano by running sudo nano /boot/config.txt and then scrolling to the bottom and add
