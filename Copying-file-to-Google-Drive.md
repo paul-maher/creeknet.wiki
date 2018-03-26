@@ -34,5 +34,13 @@ To set the upload to run automatically every day, add an entry to the crontab fi
 
 And add this to the end of the file:
 
-   TODO
+    # Run Creeknet uploader once per day
+    15 1 * * * sudo python /home/pi/development/1wtemp/creekupload.py
+
+To upload the files at 15 minutes past 1 every day. Select a time that is appropriate for your environment. The crontab job runs as root so copy the credentials file to the root home directory:
+
+    sudo mkdir /root/.credentials
+    sudo cp /home/pi/.credentials/drive-python-quickstart.json /root/.credentials
+
+
 
