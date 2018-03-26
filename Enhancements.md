@@ -12,3 +12,6 @@ Its fiddly and error prone to set up the creeknetcfg.json file for the first tim
 
 ### Monitoring the collector
 Its not clear at this stage how the Pi and the associated electronics will survive long term the rigours of a harsh environment. It may be worth considering adding a low cost humidity and temperature sensor to the inside of the collector unit and have it report (perhaps by email?) of excessive values.
+
+### Security context
+At the moment all the jobs run as root. Which is probably not appropriate. They should really be changed to run as the user 'pi'
