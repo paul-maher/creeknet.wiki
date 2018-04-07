@@ -56,5 +56,7 @@ TODO
         # Start Creeknet Data Collector
         @reboot sudo python3 /home/pi/development/1wtemp/creeknet.py
 
+1. Connect the collector unit to the PoE source and reboot. Within a few seconds the green LED should start to flash at 1Hz. If the other LEDS comes on check the troubleshooting page for hints;
+
 
 
