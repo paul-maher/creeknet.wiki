@@ -15,7 +15,11 @@ If one of the sensors appears to be consistently returning a zero or error value
 
     "colour":"Blue/Green",
 
-This is the colour of the zip ties on the end of the sensor which should help you identify which sensor to replace. When the new sensor is installed, use the 1wxxx command to identify the hardware id of the new sensor and paste that into the creeknetcfg.json file. Check the log files to confirm this has resolved the issue.
+This is the colour of the zip ties on the end of the sensor which should help you identify which sensor to replace. When the new sensor is installed, use the 
+
+   w1thermsensor ls
+
+command to identify the hardware id of the new sensor and paste that into the creeknetcfg.json file. Check the log files to confirm this has resolved the issue.
 
 ### Setting the software to run manually
 Run the command 'sudo crontab -e' and add a '#' character to comment out the line as follows:
