@@ -13,7 +13,7 @@ In the event of errors from the sensors, check the electrical connections to the
 
 If one of the sensors appears to be consistently returning a zero or error value it may need to be replaced (they are not really designed for salt-water so they will fail eventually). Look in the creeknetcfg.json file and identify (from the column name) the sensor that is failing. You will see an entry like:
 
-    "colour":"Red",
+    "colour":"Blue/Green",
 
 This is the colour of the zip ties on the end of the sensor which should help you identify which sensor to replace. When the new sensor is installed, use the 1wxxx command to identify the hardware id of the new sensor and paste that into the creeknetcfg.json file. Check the log files to confirm this has resolved the issue.
 
