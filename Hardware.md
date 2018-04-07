@@ -21,3 +21,6 @@ Note the neither box is completely waterproof. To avoid condensation build up bo
 ### Sensors
 The temperature sensors are all DS18B20 1-Wire sensors mounted on various length cables, typically 5M, 10M or 15M. Each sensors has two coloured cables ties on the end to aid in identification. This will correspond to values in the JSON configuration file.  These sensors are waterproof but not really designed for salt water so they will occasionally fail. Replacing a sensor should be fairly straight forward requiring a screwdriver and a replacement cable tie. If a glue gun is available then ideally the grommets will be secured with hot glue.
 
+### Power
+Power to the unit is supplied via PoE (Power Over Ethernet). Typically this is a 48V source which will allow for a lengthy connection back to the router. the Pi zero and the 1-Wire sensors draw a very low current so there is plenty of spare capacity for expansion. Keep an eye on the current draw though to ensure that the PoE extractor is not overloaded.  The collectors have not been tested during a hot summer so heat management within the Pi housing might also becomes a problem. 
+
