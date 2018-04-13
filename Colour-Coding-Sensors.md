@@ -6,3 +6,5 @@ It's not set in stone, but as a guide I suggest:
 * 10M - Green plus one other colour
 * 5M - Blue plus one other colour
 
+The sensors have the same coloured identifiers at both ends
+
