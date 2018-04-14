@@ -1,10 +1,14 @@
-The temperature sensors are waterproofed and mounted on the end of long, anonymous black wires of length 5M, 10M and 15M. It's quite hard to tell them apart so to mitigate this, and to make it easier to replace sensors they are fitted with coloured zip ties to aid identification.
+Central to the Creeknet sensor system are the temperature sensors. These are waterproofed and mounted on the end of long, anonymous black wires of lengths 5M, 10M and 15M, that feed into the sensor box.  It's quite hard to tell them apart, so to mitigate this, and to make it easier to replace sensors they are fitted with coloured zip ties to aid identification.
 
-It's not set in stone, but as a guide I suggest:
+Currently we are using the following guide:
 
 * 15M - Red plus one other colour
 * 10M - Green plus one other colour
 * 5M - Blue plus one other colour
 
-The sensors have the same coloured identifiers at both ends
+(photo here)
+
+The sensors have the same coloured identifiers at both ends: by the sensor, and back at the sensor box.
+
+
 
