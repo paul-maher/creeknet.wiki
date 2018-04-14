@@ -1,4 +1,4 @@
-The configuration options for the creekNet pjoject are held in a configuration file managed by the CreekNetCfg class. The default configuration file is called creeknetcfg.json. It holds a description of the sensors, and a section for global options to control the behaviour. A typical config file looks like:
+The configuration options for the creekNet project are held in a configuration file managed by the CreekNetCfg class. The default configuration file is called creeknetcfg.json. It holds a description of the sensors, and a section for global options to control the behaviour. A typical config file looks like:
 
     {
       "sensors": [
@@ -53,9 +53,9 @@ Within the parameters section the values are:
 
 * "delay": Number of seconds between sensor readings
 * "gcuid": Name of this sensor, appears as part of the name of the CSV file
-* "title": Text description of this sensor. Not currently used
-* "lat": Text value of latitude of this sensor. Not currently used
-* "long": Text value of longditude of this sensor. Not currently used
+* "title": Text description of this sensor. _Not currently used_
+* "lat": Text value of latitude of this sensor. _Not currently used_
+* "long": Text value of longditude of this sensor. _Not currently used_
 * "maziServerAddress": IP address of the MAZI portal server 
 * "traceLevel": Level of entries to be written to the trace file
 
