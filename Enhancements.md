@@ -10,6 +10,9 @@ Currently only 1-Wire sensors are supported. The breakout board has lots of avai
 ### Self configuring
 Its fiddly and error prone to set up the creeknetcfg.json file for the first time. A possible enhancement would be to have a utility to query the 1-Wire bus, prompt for other settings and produce the configuration file automatically.
 
+### Enhance diagnostic Lights.
+Its clear the LED lights are not bright enough. A jumper selecting one of two resistors should be installed to allow the lights to be 3 or 4 times brighter. 
+
 ### Monitoring the collector
 Its not clear at this stage how the Pi and the associated electronics will survive long term the rigours of a harsh environment. It may be worth considering adding a low cost humidity and temperature sensor to the inside of the collector unit and have it report (perhaps by email?) of excessive values.
 
