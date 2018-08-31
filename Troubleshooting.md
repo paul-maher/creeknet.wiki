@@ -47,7 +47,7 @@ And then reinstall the libraries using:
 The first real-world diagnosis turned out to be caused by a corrupted SD card. As the Pi would not boot, the resolution consisted of swapping out first the Pi, then the SD card to determine root cause. Working live on the data collection site was not easy - so for production systems it might be appropriate to have a portable HDMI screen that you can plug into the collector to see what is being output. This would have helped in this particular case. 
 
 ### Sensor reporting N/A or nonsense value. 
-As sensors fail, they will start to report N/A in the log files. Empirically it seems that the 15M sensors are more prone to failure. They may also report 85.0 degrees which is another indicator of failure. Sometimes they fail slowly so sporadically report N/A or 85.0
+As sensors fail, they will start to report N/A in the log files. Empirically it seems that the 15M sensors are more prone to failure. They may also report 85.0 degrees which is another indicator of failure. Sometimes they fail slowly so sporadically report N/A or 85.0. The resolution appears only to be to replace them. 
 
 
 
