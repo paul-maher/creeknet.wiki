@@ -43,5 +43,7 @@ And then reinstall the libraries using:
 
     sudo apt-get install python3-w1thermsensor
 
+### Corrupted SD Card
+The first real-world diagnosis turned out to be caused by a corrupted SD card. As the Pi would not boot, the resolution consisted of swapping out first the Pi, then the SD card to determine root cause. Working live on the data collection site was not easy - so for production systems it might be appropriate to have a portable HDMI screen that you can plug into the collector to see what is being output. This would have helped in this particular case. 
 
 
