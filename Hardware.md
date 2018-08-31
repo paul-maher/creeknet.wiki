@@ -14,6 +14,7 @@ The second, smaller box basically just provides a parallel connection to all the
 
 Note that the extender box is connected to the Pi Houseing using standard main cable. For clarity the BROWN wire corresponds to the 3.3V power supply and connects to the RED connector on the 1-Wire devices. The BLUE wire corresponds to ground and is connected to the BLACK wire on the 1-Wire devices. The GREEN/YELLOW wire conencts to the remaining connector on the 1-Wire devices, typically this is WHITE
 
+[TODO: This is deprecated - now using 3 way latch housings]
 The connector cable is connected to a chocolate-block style connector and protected from mechanical strain with a cable tie. If replacing the cable remember to replace the cable ties as well.
 
 Note the neither box is completely waterproof. To avoid condensation build up both boxes have a small aperture to allow any residual moisture to escape. Hopefully the position will prevent any rain water or insects from getting in.
