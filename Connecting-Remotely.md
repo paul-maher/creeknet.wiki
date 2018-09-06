@@ -46,7 +46,4 @@ To stop the collector use the command:
 ### Restarting
 If for any reason you need to restart the collector unit use the command:
 
- sudo reboot now
-
-    dfdfg
-    dfgdfg
+  sudo reboot now
