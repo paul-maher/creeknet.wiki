@@ -11,7 +11,7 @@ If you are connecting locally, i.e. your computer is on the same Wifi router (ei
 the collector is connected to then you will need:
 
 1. Local IP address of the collector
-Thias can ve a bit trickly to establish. A utility to make this easier is in development
+This can be a bit tricky to establish. A utility to make this easier is in development
 2. Local port number 
 By default this is 22.
 3. The user name
@@ -24,9 +24,9 @@ If you are connecting remotely, i.e. your computer is not on the same on the sam
 then you will need:
 
 1. Remote IP address of the collector
-This can ve a bit trickly to establish. A utility to make this easier is in development
+This can be a bit tricky to establish. A utility to make this easier is in development
 2. Local port number 
-By default this is 22.
+By default this is 22. But your network admin may have changed it. 
 3. The user name
 Talk to the person that did the installation
 4. Password 
