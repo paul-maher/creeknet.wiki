@@ -7,11 +7,11 @@ someone in a block of flats so you need the name (username), the address (IP add
 to make the connection, oh and yes you will need the password :)
 
 ### Connection from Inside a local network
-If you are connecting locally, i.e. your computer is on the same Wifi router (either wired or wireless) that
+If you are connecting locally, i.e. your computer is on the same WiFi router (either wired or wireless) that
 the collector is connected to then you will need:
 
 1. Local IP address of the collector.
-This can be a bit tricky to establish. A utility to make this easier is in development
+This can be a bit tricky to establish. A utility to make this easier is in development (September 2018).
 2. Local port number.
 By default this is 22.
 3. The user name.
@@ -20,13 +20,13 @@ Talk to the person that did the installation
 Talk to the person that did the installation
 
 ### Connection from Outside a local network
-If you are connecting remotely, i.e. your computer is not on the same on the same Wifi router
+If you are connecting remotely, i.e. your computer is not on the same on the same WiFi router
 then you will need:
 
 1. Remote IP address of the collector
 This can be a bit tricky to establish. A utility to make this easier is in development
 2. Local port number.
-By default this is 22. But your network admin may have changed it. As you will be connecting through a network router a route needs to be established beforehand using a technique called 'port forwarding'. Hopefully your network admin will have done this for you. Generally it is considered bad practice to use port 22 as it is 'well known' and will be the first port hackers will use to try and get access to your system. Typically we have used port 1922 or port 2022 instead (but don't tell the hackers;)
+By default this is 22. But your network administrator may have changed it. As you will be connecting through a network router, a route needs to be established beforehand using a technique called 'port forwarding'. Hopefully your network admin will have done this for you. Generally it is considered bad practice to use port 22 as it is 'well known' and will be the first port hackers will use to try and get access to your system. Typically we have used port 1922 or port 2022 instead (but don't tell the hackers;)
 3. The user name.
 Talk to the person that did the installation
 4. Password.
