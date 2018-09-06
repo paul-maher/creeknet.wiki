@@ -37,13 +37,26 @@ The log files are in a separate directory so change into that directory using:
 
     cd ~/development/1wtemp/logs
 
+List the files using this command
+
+    ls -alh
+
+And view the file using one of:
+
+    more xxxx
+    tail xxxx
+
 ### Accessing the Trace files
 The trace files are in a separate directory so change into that directory using:
+
+    cd ~/development/1wtemp/trace
 
 ### Shutting Down / Stopping the collector
 To stop the collector use the command:
 
     sudo shutdown now
+
+Once it ius shutdown you will need to remove and restore power to get it going again so beware of this command if there is no one at the remote site that can do that for you.
 
 ### Restarting
 If for any reason you need to restart the collector unit use the command:
