@@ -55,7 +55,7 @@ List the files using this command
 
     ls -alh
 
-And view the file something long the lines of:
+And view the files using something along the lines of:
 
     more creeknettrace.log
     tail  creekupload.log
