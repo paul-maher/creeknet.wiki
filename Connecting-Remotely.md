@@ -6,7 +6,7 @@ and run that to make your remote connection. Note that connecting remotelty is a
 someone in a block of flats so you need the name (username), the address (IP address) and the flat number (port number) 
 to make the connection, oh and yes you will need the password :)
 
-### # Connection from Inside a local network
+### Connection from Inside a local network
 If you are connecting locally, i.e. your computer is on the same Wifi router (either wired or wireless) that
 the collector is connected to then you will need:
 
