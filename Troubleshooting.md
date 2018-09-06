@@ -49,7 +49,7 @@ The first real-world diagnosis turned out to be caused by a corrupted SD card. A
 ### Sensor reporting N/A or nonsense value. 
 As sensors fail, they will start to report N/A in the log files. Empirically it seems that the 15M sensors are more prone to failure. They may also report 85.0 degrees which is another indicator of failure. Sometimes they fail slowly so sporadically report N/A or 85.0. The resolution appears only to be to replace them. 
 
-We have also seen evidence of a gradually fading reporting values down to -50 rather than reporting NA or 85.0.
+We have also seen evidence of a gradually fading sensor reporting values down to -50 rather than reporting NA or 85.0.
 
 
 
