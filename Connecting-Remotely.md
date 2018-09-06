@@ -18,3 +18,16 @@ By default this is 22.
 Talk to the person that did the installation
 4. Password 
 Talk to the person that did the installation
+
+### Connection from Outside a local network
+If you are connecting remotely, i.e. your computer is not on the same on the same Wifi router
+then you will need:
+
+1. Remote IP address of the collector
+This can ve a bit trickly to establish. A utility to make this easier is in development
+2. Local port number 
+By default this is 22.
+3. The user name
+Talk to the person that did the installation
+4. Password 
+Talk to the person that did the installation
