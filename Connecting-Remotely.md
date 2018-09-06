@@ -43,8 +43,8 @@ List the files using this command
 
 And view the file using one of:
 
-    more xxxx
-    tail xxxx
+    more CREEK01-2018-09-06.csv
+    tail CREEK01-2018-09-06.csv
 
 ### Accessing the Trace files
 The trace files are in a separate directory so change into that directory using:
@@ -55,10 +55,10 @@ List the files using this command
 
     ls -alh
 
-And view the file using one of:
+And view the file something long the lines of:
 
-    more xxxx
-    tail xxxx
+    more creeknettrace.log
+    tail  creekupload.log
 
 ### Shutting Down / Stopping the collector
 To stop the collector use the command:
