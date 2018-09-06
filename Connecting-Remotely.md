@@ -5,3 +5,16 @@ If you need to directly view the data files or for debugging and diagnosis you c
 and run that to make your remote connection. Note that connecting remotelty is a bit like writting a letter to 
 someone in a block of flats so you need the name (username), the address (IP address) and the flat number (port number) 
 to make the connection, oh and yes you will need the password :)
+
+# Connection from Inside a local network
+If you are connecting locally, i.e. your computer is on the same Wifi router (either wired or wireless) that
+the collector is connected to then you will need:
+
+1. Local IP address of the collector
+Thias can ve a bit trickly to establish. A utility to make this easier is in development
+2. Local port number 
+By default this is 22.
+3. The user name
+Talk to the person that did the installation
+4. Password 
+Talk to the person that did the installation
