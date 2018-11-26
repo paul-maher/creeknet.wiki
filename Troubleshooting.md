@@ -51,5 +51,26 @@ As sensors fail, they will start to report N/A in the log files. Empirically it 
 
 We have also seen evidence of a gradually fading sensor reporting values down to -50 rather than reporting NA or 85.0.
 
+### Gradual degradation
+
+Over time the sensors, or other components will inevitably fail and give intermittent readings which will look like this
+
+26/11/2018,11:27:38,7.12,7.00,7.62,6.50,8.06
+26/11/2018,11:28:42,7.19,7.06,7.62,6.50,8.06
+26/11/2018,11:29:46,7.06,7.06,7.62,6.38,8.06
+26/11/2018,11:30:51,7.06,7.06,7.62,6.44,8.06
+26/11/2018,11:31:52,N/A,N/A,N/A,N/A,N/A
+26/11/2018,11:32:56,7.25,7.06,7.69,6.38,8.06
+26/11/2018,11:34:00,7.12,7.06,7.62,6.31,8.19
+26/11/2018,11:35:04,7.12,7.06,7.62,6.25,8.12
+26/11/2018,11:36:09,7.19,7.06,7.69,6.31,8.12
+
+It's hard to diagnose these kind of issues, but the mitigation might be:
+
+* Update to the latest OS patches
+* Consider alternate 1-wire extensions
+* Disable problem sensors
+& Replace/Inject approximated values for the N/A readings 
+
 
 
