@@ -70,7 +70,7 @@ It's hard to diagnose these kind of issues, but the mitigation might be:
 * Update to the latest OS patches
 * Consider alternate 1-wire extensions
 * Disable problem sensors
-& Replace/Inject approximated values for the N/A readings 
+* Replace/Inject approximated values for the N/A readings 
 
 
 
