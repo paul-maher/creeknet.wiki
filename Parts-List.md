@@ -32,13 +32,3 @@ https://www.ebay.co.uk/itm/4x-40-Pin-RoHS-PCB-IC-Socket-DIL-DIP-40-way-0-6/20096
 2 x 15M temp sensors
 e.g. https://www.ebay.co.uk/itm/1x-15M-DS18B20-Waterproof-Sensor-Digital-thermometer-Thermal-Probe-Arduino-UK-/123434927055?hash=item1cbd4b83cf
 
-While you have your credit card out :) Can't help thinking this would be awesome to point at the creek over time:
-https://shop.pimoroni.com/products/mlx90640-thermal-camera-breakout?variant=12536948654163
-
-And This might be worth having a look at:
-https://shop.pimoroni.com/products/bme680-breakout
-
-Can;t help woondering is we could do turbidity with this:
-https://shop.pimoroni.com/products/as7262-6-channel-spectral-sensor-spectrometer-breakout
-
-
